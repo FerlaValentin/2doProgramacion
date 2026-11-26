@@ -1,0 +1,25 @@
+# Windows build files
+*.exe
+*.ilk
+*.obj
+*.pdb
+*.ini
+*.log
+# Macos build files
+*.o
+main
+# Macos ignore files
+.DS_Store
+# Binary files
+*.dat
+# Macos ignore files
+._*
+.DS_Store
+!premake5.exe 
+build/
+bin/
+.vs/
+imgui.ini
+.DS_Store
+doc/
+tools/doxygen/
